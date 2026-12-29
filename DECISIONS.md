@@ -1,0 +1,27 @@
+# Registre des décisions produit
+
+[État du projet](ETAT.md) · [Questions ouvertes](QUESTIONS.md)
+
+## 29 décembre 2026 · Choix acquis en discussion avec le responsable produit
+
+| Sujet | Choix du responsable produit | Conséquence pour la conception |
+|---|---|---|
+| Mission | Combiner proactivité et autonomie par objectifs | L’agent observe, planifie, agit dans ses limites, suit les résultats et propose des ajustements. Il pourra travailler sans attendre un message. |
+| Pouvoir de décision | Autorisations configurables par entreprise et par compétence, validation humaine par défaut pour les actions sensibles | L’agent peut préparer une campagne ou une demande de remise et attendre une décision. Les droits précis restent à configurer. |
+| Cycle commercial | Acquisition, conversion et fidélisation, y compris prospection | À terme, rechercher des prospects sur des sources autorisées, comprendre leurs besoins, les prioriser et préparer une approche. Distinguer préparation et autorisation d’envoi. |
+| Marchés | B2B et B2C | Un même moteur doit s’adapter aux professionnels, aux particuliers et aux entreprises qui servent les deux. |
+| Communication | Les quatre niveaux, progressivement | 1. Texte. 2. Documents, images, vidéos et vocaux. 3. Appels en temps réel. 4. Visioconférences. Préserver le contexte si l’identité est vérifiée. |
+| Mémoire | Mémoire propre à chaque entreprise et amélioration collective supervisée par Odéolabs | Séparer les données des clients. Diffuser des méthodes généralisées, revues et testées. Aucun partage automatique des conversations ou des fichiers entre entreprises. |
+| Entraînement | Simulations autonomes pendant les périodes d’inactivité | Prévoir des cas fictifs, un évaluateur distinct, un plafond de dépenses et une validation avant activation. Les règles précises restent ouvertes. |
+| Architecture de l’agent | Hybride | Commencer avec un agent principal et des compétences modulaires. Ajouter des spécialistes en arrière-plan lorsqu’un gain mesurable le justifie. |
+| Modèles | Sélection automatique de modèles, plusieurs fournisseurs possibles à terme | Prévoir un choix selon la tâche, la qualité, la confidentialité, le coût et la disponibilité. Le modèle initial et les fournisseurs restent à choisir. |
+| Hébergement | Cloud pour la V1, hybride à terme | Les tâches cloud peuvent tourner indépendamment du PC. Un programme local facultatif pourra accéder aux ressources internes autorisées si elles sont disponibles. |
+| Connexions | Installation initiale par Odéolabs, puis gestion autonome par l’entreprise | Prévoir la connexion, la révocation, les permissions et le suivi de l’état de chaque outil. |
+| Extension des outils | Développement assisté et création autonome en environnement isolé | À terme, lire une documentation, proposer du code, tester un connecteur et soumettre les changements à l’équipe. Aucune mise en production automatique. |
+| Expertise | Bibliothèque de connaissances commerciales | Exploiter des ressources autorisées, écrire des procédures adaptées et mesurer les résultats. La fiche 01 sur le prix fournit le premier exemple. |
+
+**À préciser plus tard.** La correction humaine, l’analyse des expériences, la formation continue et la recherche autonome ont été proposées comme moyens d’apprentissage. L’accord explicite portait sur les simulations et le principe d’amélioration supervisée. Les droits de recherche et de modification durable restent à définir.
+
+## Ajouter une décision
+
+Pour chaque nouveau choix, ajouter la date, la question concernée, le choix explicite, son effet sur le produit et le lien vers le ticket ou la PR. Indiquer si la décision remplace un choix antérieur. Conserver la trace de l’ancien choix. Les recommandations non validées restent dans QUESTIONS.md.
