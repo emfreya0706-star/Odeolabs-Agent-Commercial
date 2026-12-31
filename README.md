@@ -1,31 +1,26 @@
 # Odéolabs / Agent commercial IA
 
-[Reprendre le projet](ETAT.md) · [Tâches ouvertes](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22AC-IA%22) · [Travaux à relire](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22AC-IA%22) · [Décisions](DECISIONS.md)
+**Conception V1 terminée le 31 décembre 2026. Construction non lancée.**
 
-**Produit interne Odéolabs pour entreprises B2B et B2C** · Dossier ouvert le 29 décembre 2026
+Un commercial IA configurable pour les entreprises B2B et B2C. Il accompagne une demande jusqu’à la signature, au paiement et au suivi après-vente, dans les limites fixées par chaque entreprise. Le premier scénario décrit une agence de services. Le second transpose le même moteur à une boutique.
 
-Un commercial IA suit une demande de la première question jusqu’à la commande, au rendez-vous ou à la reprise par un humain. Chaque entreprise configure ses données et les actions permises. Le projet démarre en conception sur des données fictives. Aucun service en production ni client pilote n’est rattaché à ce dossier.
+[Lire le cahier des charges](docs/cahier-des-charges-v1.md) · [Reprendre le projet](ETAT.md) · [Voir le plan de construction](plan.md)
 
-## Reprise en début de session
+## Documents de référence
 
-1. Lire [les consignes communes](AGENTS.md), [l’état courant](ETAT.md) et [les décisions](DECISIONS.md) depuis la dernière version de `main`.
-2. Regarder les [tickets actifs](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22AC-IA%22) et les [PR ouvertes](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22AC-IA%22), y compris les derniers commentaires. Une branche peut contenir des travaux encore absents de `main`.
-3. Pour poursuivre avec le responsable produit, poser uniquement la première question non résolue. Pour contribuer en parallèle, prendre une tâche libre et délimiter les fichiers concernés.
-
-## Documents de travail
-
-| Besoin | Document |
+| Pour… | Ouvrir |
 |---|---|
-| Comprendre la mission, les utilisateurs et les limites | [Brief produit](brief.md) |
-| Connaître la dernière étape validée et le prochain point | [État courant](ETAT.md) |
-| Éviter de rouvrir un choix déjà fait | [Registre des décisions](DECISIONS.md) |
-| Poursuivre les arbitrages avec le responsable produit | [Questions à traiter](QUESTIONS.md) |
-| Consulter les scénarios, les outils proposés et les 18 évaluations | [Cahier technique initial](docs/cahier-des-charges-v0.1.md) |
-| Étudier le traitement d’une objection de prix et ses huit simulations | [Fiche métier 01](competences/objection-prix.md) |
-| Préparer l’analyse et le plan de développement | [Ordre de développement](docs/cahier-des-charges-v0.1.md#9-ordre-de-développement) |
+| Comprendre le projet en quelques minutes | [Brief](brief.md) |
+| Retrouver les choix validés et leur portée | [Décisions Q1 à Q9](DECISIONS.md) |
+| Configurer une entreprise, définir le parcours et superviser l’agent | [Cahier des charges V1](docs/cahier-des-charges-v1.md) |
+| Connaître les outils, les états, les permissions et les données | [Analyse technique](analyse-technique.md) |
+| Préparer le comportement commercial | [Compétences](competences/referentiel.md) et [objection de prix](competences/objection-prix.md) |
+| Vérifier les résultats | [46 scénarios de recette](tests/matrice.md) |
+| Répartir les travaux et organiser le pilote | [Plan des lots](plan.md) et [paramètres réels à renseigner](QUESTIONS.md) |
+| Retrouver le point de départ historique | [Version 0.1](docs/cahier-des-charges-v0.1.md) |
 
-## Message de reprise pour un agent connecté à GitHub
+## Travail partagé
 
-> Reprends l’agent commercial Odéolabs dans [ce dossier](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial). Lis AGENTS.md, ETAT.md, DECISIONS.md et les derniers tickets et PR AC-IA. Continue à partir du dernier point ouvert et consigne dans GitHub les seuls éléments destinés à être publics. Une seule question à la fois.
+Lire [AGENTS.md](AGENTS.md), [ETAT.md](ETAT.md), les [tickets](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues) et les [PR](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls) avant de travailler. Consigner les résultats et les limites dans le ticket de chaque sujet. Distinguer une validation produit, un dépôt de code, un test exécuté et une intégration effective.
 
-Cet espace est partagé au moyen de Git. Une conversation privée n’est visible des autres agents que pour les éléments consignés dans le dépôt ou dans un ticket. La lecture est publique. La mise à jour directe nécessite un accès en écriture. Les contributions externes passent par une proposition de modification (pull request). La création du dossier ne les lance pas automatiquement.
+Ce dépôt public contient les spécifications et les cas fictifs. Les accès réels, secrets, données de clients et informations confidentielles restent hors de cet espace. Le dépôt ne lance aucun agent automatiquement.
