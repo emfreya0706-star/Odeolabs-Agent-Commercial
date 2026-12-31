@@ -20,7 +20,7 @@
 | Extension des outils | Développement assisté et création autonome en environnement isolé | À terme, lire une documentation, proposer du code, tester un connecteur et soumettre les changements à l’équipe. Aucune mise en production automatique. |
 | Expertise | Bibliothèque de connaissances commerciales | Exploiter des ressources autorisées, écrire des procédures adaptées et mesurer les résultats. La fiche 01 sur le prix fournit le premier exemple. |
 
-**À préciser plus tard.** La correction humaine, l’analyse des expériences, la formation continue et la recherche autonome ont été proposées comme moyens d’apprentissage. L’accord explicite portait sur les simulations et le principe d’amélioration supervisée. Les droits de recherche et de modification durable restent à définir.
+**Historique au 29 décembre, complété en fin de registre.** La correction humaine, l’analyse des expériences, la formation continue et la recherche autonome ont été proposées comme moyens d’apprentissage. L’accord explicite portait sur les simulations et le principe d’amélioration supervisée. Les limites sont précisées dans le cahier V1.
 
 ## 31 décembre 2026 · [Cadrage produit #1](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1)
 
@@ -38,12 +38,29 @@ Le responsable produit a choisi de détailler d’abord le parcours B, une entre
 
 Le [choix C](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239229430) inclut la qualification du besoin, du budget et du délai, le rendez-vous si utile, l’analyse du projet, la proposition, le devis et la négociation. L’agent accompagne ensuite les parties jusqu’à la signature du contrat, suit le paiement, transmet le dossier aux équipes opérationnelles et assure le suivi après-vente.
 
-L’entreprise configure les permissions par action. Les engagements sensibles restent soumis à validation humaine. L’accompagnement de la signature ne confère pas à l’agent le droit de signer à la place du client ou de l’entreprise. La portée du parcours est validée. Les critères de contrôle proposés dans le brief restent à détailler. Aucune opération réelle n’est lancée.
+L’entreprise configure les permissions par action. Les engagements sensibles restent soumis à validation humaine. L’accompagnement de la signature ne confère pas à l’agent le droit de signer à la place du client ou de l’entreprise. La portée du parcours est validée. Les contrôles sont précisés dans la [matrice de validation](tests/matrice.md). Aucune opération réelle n’est lancée.
 
 ### Organisation du travail
 
-Le responsable produit et son assistant de conception définissent ensemble le produit, une décision à la fois. Les autres agents interviendront à la construction, une fois la conception terminée et le passage au développement validé. Le choix du premier parcours sert à ordonner la conception.
+Le responsable produit et son assistant de conception ont défini ensemble le produit, d’abord point par point puis en une passe pour les dernières recommandations. Les autres agents interviendront à la construction, une fois la conception terminée et le passage au développement validé. Le choix du premier parcours sert à ordonner la conception.
+
+## 31 décembre 2026 · [Clôture groupée du cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239332260)
+
+Le responsable produit a validé ensemble les recommandations déjà présentées et demandé de terminer le cadrage sans nouvelles consultations successives. Les précisions apportées pour rendre le projet exécutable sont des valeurs de référence révisables. La validation des orientations ne constitue ni une habilitation à engager une dépense ni un lancement du développement.
+
+| Point | Décision et application |
+|---|---|
+| Q4 · Intégration | Retenir les quatre voies A, B, C et D. Entretien intelligent, documents, exploration autorisée des outils et observation limitée. Présenter les sources et écarts au dirigeant pour correction et validation. |
+| Q5 · Autonomie | Définir les pouvoirs par compétence et par entreprise. Préparer les actions sensibles puis attendre une décision humaine explicite. Appliquer la [matrice d’autonomie](docs/cahier-des-charges-v1.md). |
+| Q6 · Reprise humaine | Suspendre les réponses de l’agent dès la prise en charge. Transmettre résumé et historique utile, attendre une restitution explicite. |
+| Q7 · Relances | Limiter par motif, canal, accord, horaire et état du dossier. Recontrôler à l’exécution et annuler les tâches devenues inutiles. |
+| Q8 · Démonstration | Simulateur de messagerie web et vue de supervision sur données fictives. WhatsApp officiel et les autres connexions réelles relèvent d’un pilote distinct. |
+| Q9 · Collaboration | Conserver ce dépôt comme référence documentaire publique, coordonner par tickets et PR. Choix de conception pour la suite, isoler le code propriétaire dans un espace privé au moment de la construction. Aucun dépôt technique supplémentaire créé ici. |
+
+La mémoire, les corrections, l’analyse des expériences, la formation continue et la recherche autorisée alimentent des propositions contrôlées. Les résultats des simulations sont évalués indépendamment. Aucune réécriture autonome des règles, aucun mélange de données entre entreprises.
+
+**Portée des choix.** Les horaires, échéanciers et prix fictifs, les fournisseurs pressentis, les limites d’essais, la répartition des lots et la taille du jeu de recette sont des choix de conception. Les réglages de chaque pilote se renseignent à partir de faits réels dans un espace autorisé.
 
 ## Ajouter une décision
 
-Pour chaque nouveau choix, ajouter la date, la question concernée, le choix explicite, son effet sur le produit et le lien vers le ticket ou la PR. Indiquer si la décision remplace un choix antérieur. Conserver la trace de l’ancien choix. Les recommandations non validées restent dans QUESTIONS.md.
+Pour chaque nouveau choix, ajouter la date, la question concernée, le choix explicite, son effet sur le produit et le lien vers le ticket ou la PR. Indiquer si la décision remplace un choix antérieur. Conserver la trace de l’ancien choix. Conserver les paramètres propres au pilote dans son espace autorisé, hors de ce dépôt public.

@@ -1,37 +1,20 @@
-# Questions de conception
+# Cadrage terminé • Préparation du pilote
 
-[État du projet](ETAT.md) · [Décisions déjà prises](DECISIONS.md)
+[Décisions Q1 à Q9](DECISIONS.md) · [Plan de construction](plan.md) · [Ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1)
 
-Poser une seule question par échange. Enregistrer la réponse dans le ticket de cadrage, puis déplacer le choix validé vers le registre des décisions. Conserver la numérotation pour les références.
+Le cadrage fonctionnel est terminé. Ne pas relancer le questionnaire initial. Le tableau distingue ce qui est conçu des valeurs réelles qu’aucun dossier fictif ne permet de déterminer.
 
-**Q1 résolue le 31 décembre 2026.** [Personnalité C + D](DECISIONS.md) · [Ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1)
-
-**Q2 résolue le 31 décembre 2026.** [Services d’abord, boutique ensuite](DECISIONS.md).
-
-**Q3 résolue le 31 décembre 2026.** [Services, niveau C jusqu’au suivi après-vente](DECISIONS.md).
-
-### Avant le premier prototype
-
-| N° | Question à poser | Recommandation de départ |
+| Sujet | Choix de conception | Donnée à obtenir au moment opportun |
 |---|---|---|
-| 4 | Quelles informations l’entreprise devra-t-elle fournir pour rendre ce parcours possible ? | Définir un petit formulaire avec catalogue ou prestations, tarifs, horaires, conditions, règles et responsable. Commencer par des données fictives. |
-| 5 | Quelles actions de ce parcours l’agent peut-il exécuter seul et lesquelles exigent ton accord ? | Décider action par action. Clarifier notamment les remises, les modifications de devis et les validations en attente. Un seuil de démonstration ne vaut pas règle générale. |
-| 6 | Quand faut-il rendre la main à un humain et comment reprend-il la conversation ? | Afficher le résumé, le motif et la prochaine action. Suspendre l’agent jusqu’à reprise explicite. |
-| 7 | Quelles relances veux-tu autoriser dans ce premier parcours ? | Définir déclencheur, délai, nombre maximal, accord du client et conditions d’arrêt. |
-| 8 | Où souhaites-tu voir fonctionner la première démonstration ? | Proposer une messagerie web simulant le premier canal texte et une vue de suivi minimale. Réserver l’intégration WhatsApp officielle au pilote autorisé. |
-| 9 | Le premier lot de code restera-t-il dans ce dossier ou utilisera-t-il un dépôt technique distinct ? | GitHub est déjà choisi pour le suivi. Ne reposer que la question du code si le périmètre technique le nécessite. |
+| Entreprise pilote | Priorité à une entreprise de services volontaire | Organisation, interlocuteur habilité et périmètre du pilote |
+| Données et accès | Droits par rôle et par ressource, minimisation et révocation | Rôles nominatifs, durées par finalité et modalités d’effacement |
+| Connexions | Une source de référence par type de donnée, permissions minimales | Ressources effectivement utilisées, éligibilité et modalités d’accès |
+| Budget | Mesurer par dossier et plafonner les appels, y compris les exercices | Montants autorisés par le responsable et tarifs fournisseurs vérifiés |
+| Modèle | Comparer les candidats sur le même jeu indépendant | Versions, mesures de qualité, coût et latence avant sélection |
+| Supervision | Priorité aux blocages, aux accords et aux reprises | Interlocuteurs, horaires et engagements de service réels |
+| Mesure | Premier encaissement vérifié par cohorte, accompagné d’indicateurs de qualité | Période de référence, fenêtre d’observation et volumes comparables |
+| Prospection | Préparer sur données synthétiques, filtrer les périmètres et exclure les oppositions | Sources, finalités et canaux autorisés pour chaque campagne |
+| Apprentissage | Évaluer, réviser, approuver et restaurer chaque version | Responsables désignés et ressources qu’ils peuvent utiliser |
+| Commercialisation | Installation accompagnée et abonnement envisagés | Nom commercial, domaine, coûts, volume, marge et conditions contractuelles |
 
-### Avant le pilote et les extensions
-
-| Sujet | Prochaine question utile |
-|---|---|
-| Entreprise pilote | Quelle entreprise volontaire a un problème commercial précis et mesurable à résoudre en premier ? |
-| Données et accès | Quels rôles peuvent consulter, corriger, exporter ou supprimer les données de cette entreprise, et combien de temps les conserver ? |
-| Connexions réelles | Quel outil du pilote fait foi pour les prix, les stocks ou les créneaux ? |
-| Budget | Quel plafond de dépense par entreprise et par mois faut-il respecter, simulations comprises ? |
-| Choix du modèle | Quels résultats sur les mêmes scénarios justifieraient le coût d’un modèle plus performant ? |
-| Supervision | Quelles informations et actions le dirigeant veut-il voir en ouvrant son tableau de bord ? |
-| Mesure | Quel indicateur comparer avant et après le pilote pour juger la valeur de l’agent ? |
-| Prospection | Quelles cibles, sources et prises de contact l’entreprise autorise-t-elle ? |
-| Apprentissage | Qui examine une amélioration et décide de l’activer, de la partager ou de l’annuler ? |
-| Commercialisation | Quelle prestation d’installation et quel abonnement proposer après mesure des coûts réels ? |
+Les décisions du client, données d’accès et conditions individuelles restent hors de GitHub public. Une information manquante bloque seulement la fonction concernée. La démonstration ne dépend d’aucun compte commercial.

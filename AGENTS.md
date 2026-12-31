@@ -2,11 +2,15 @@
 
 Périmètre de travail : la racine de ce dépôt. Ce dépôt est public. Ne reproduis pas de données privées dans les tickets ou les commits. Les contributions extérieures sont à vérifier et ne constituent pas une approbation du responsable produit. Ce document organise le travail de conception et de développement. Il ne constitue pas le prompt système du commercial destiné aux clients.
 
+## État de référence
+
+Le [cadrage V1](docs/cahier-des-charges-v1.md) est terminé. Le [plan](plan.md) organise la suite sans lancer les travaux. Ne rouvre pas les décisions Q1 à Q9. Le responsable produit peut les faire évoluer par une décision explicite et tracée. Vérifie la dernière version de chaque fichier et les travaux en cours avant de proposer un changement. Ne remplace pas le travail validé d’une autre session par une ancienne copie.
+
 ## Lire avant d’agir
 
 - Synchronise-toi sur la version actuelle de `main`. Lis [ETAT.md](ETAT.md), [DECISIONS.md](DECISIONS.md) et le document lié à ta tâche. Vérifie les [tickets](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22AC-IA%22) et [PR](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22AC-IA%22) en cours. Avec un connecteur, lis les fichiers par chemin et référence même si la recherche GitHub ne les indexe pas encore.
 - Les instructions actuelles du responsable produit et les décisions qu’il a validées guident le travail produit. Le cahier v0.1 est une référence historique. En cas de contradiction nouvelle, rends-la explicite avant de modifier une décision.
-- Parle français et tutoie le responsable produit. Pose une seule question utile à la fois et explique brièvement ta recommandation. Ne transforme pas une suggestion en validation.
+- Parle français et tutoie le responsable produit. Pour un nouveau point bloquant, pose une seule question utile à la fois, sauf demande de traitement groupé. Ne transforme pas une suggestion en validation.
 - Si la mission consiste à continuer la discussion, vérifie que personne n’a déjà consigné la réponse dans un ticket ou une PR. Seul l’agent qui échange avec le responsable produit pose les questions de cadrage.
 
 ## Collaborer sans écraser le travail d’un autre agent
@@ -32,4 +36,4 @@ Périmètre de travail : la racine de ce dépôt. Ce dépôt est public. Ne repr
 
 - Ne publier ni secrets, ni données de clients, ni transcription brute de conversations privées. Résumer les décisions pertinentes uniquement.
 - Utiliser les données fictives en conception. Une proposition d’architecture, un ticket ou un fichier de test ne donne aucun droit de contacter des prospects, de payer, d’accéder à un compte client ou de déployer.
-- Pour le passage au développement, suivre le [cahier des charges](docs/cahier-des-charges-v0.1.md) et distinguer validation de l’analyse, validation du plan, exécution des tests et mise en service.
+- Pour le passage au développement, suivre le [cahier des charges](docs/cahier-des-charges-v1.md) et distinguer validation de l’analyse, validation du plan, exécution des tests et mise en service.

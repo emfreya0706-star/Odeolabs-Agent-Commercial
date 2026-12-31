@@ -1,7 +1,9 @@
 # Brief produit • Agent commercial IA
 
-**Odéolabs · Conception du 29 décembre 2026**  
+**Odéolabs · Synthèse du 31 décembre 2026**  
 L’entreprise pilote, le nom public, le domaine et les tarifs restent à choisir.
+
+[Cahier des charges V1](docs/cahier-des-charges-v1.md) · [Plan des lots](plan.md)
 
 ## Problème et résultat recherché
 
@@ -10,6 +12,10 @@ Une demande commerciale peut rester sans suite après un premier échange, un de
 ## Utilisateurs et déclencheurs
 
 Le prospect B2B ou B2C communique avec un interlocuteur principal. Le responsable configure ses limites, suit les dossiers et valide les exceptions. Odéolabs assure la mise en place et le support autorisé. Un message entrant, un événement vérifié ou une tâche programmée peuvent déclencher le travail.
+
+## Intégration et contrôle
+
+L’entretien adaptatif, les documents, les outils autorisés et l’observation limitée alimentent une synthèse que le dirigeant corrige et valide. Les droits déterminent les actions réalisables. Une reprise humaine suspend les réponses de l’agent jusqu’à restitution explicite. Les relances dépendent de la situation à l’heure de l’envoi.
 
 ## Personnalité du commercial
 
@@ -41,7 +47,7 @@ La décision Q3 étend le scénario initial au-delà du rendez-vous. Les contrô
 
 La V1 envisagée commence par le texte et des services simulés. WhatsApp, Google Sheets, Calendar et CinetPay sont des pistes pour un futur pilote. Le modèle interprète la demande et choisit l’étape suivante. Le serveur vérifie l’entreprise, les droits, les montants, le stock et les résultats des outils. Toute donnée contradictoire appelle une clarification ou un transfert documenté.
 
-Le [cahier initial](docs/cahier-des-charges-v0.1.md) propose une architecture TypeScript. Les fournisseurs et coûts restent à évaluer. La stratégie [multi-modèles](DECISIONS.md) permet de démarrer avec peu de modèles. La prospection à grande échelle, les campagnes réelles, la création automatique d’outils en production et les appels vidéo ne font pas partie du premier essai.
+L’[analyse technique](analyse-technique.md) retient une architecture TypeScript de référence. Les fournisseurs et coûts restent à évaluer. La stratégie [multi-modèles](DECISIONS.md) permet de démarrer avec peu de modèles. La prospection à grande échelle, les campagnes réelles, la création automatique d’outils en production et les appels vidéo ne font pas partie du premier essai.
 
 ## Mesure et modèle économique
 
