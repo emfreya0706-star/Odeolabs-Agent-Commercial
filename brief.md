@@ -15,14 +15,14 @@ Le prospect B2B ou B2C communique avec un interlocuteur principal. Le responsabl
 
 L’entreprise définit la voix de sa marque et les limites de comportement. L’agent ajuste le ton et le niveau de détail à la personne dans ce cadre. Voir [la décision Q1](DECISIONS.md).
 
-## Première démonstration à choisir
+## Ordre de conception validé
 
-| Scénario fictif | Résultat attendu |
+| Scénario fictif | Résultat proposé à valider |
 |---|---|
-| Atelier Sable | Un article à 25 000 FCFA et 2 000 FCFA de livraison. Une seule commande et un seul lien simulé. Paiement marqué comme confirmé uniquement sur vérification du prestataire simulé. Stock cohérent. |
-| Studio Horizon | Qualifier le besoin et réserver un seul créneau libre malgré une demande concurrente. Soumettre le prix à un responsable et annuler les relances inutiles. |
+| 1. Studio Horizon, services | Qualifier le besoin et réserver un seul créneau libre malgré une demande concurrente. Soumettre le prix à un responsable et annuler les relances inutiles. |
+| 2. Atelier Sable, boutique | Un article à 25 000 FCFA et 2 000 FCFA de livraison. Une seule commande et un seul lien simulé. Paiement marqué comme confirmé uniquement sur vérification du prestataire simulé. Stock cohérent. |
 
-Un parcours est à retenir en premier. L’autre vérifie ensuite que le même moteur sert deux métiers sans règles codées en dur par client.
+Le parcours boutique permettra ensuite de vérifier que le même moteur sert deux métiers sans règles codées en dur par client.
 
 ## Outils et limites
 

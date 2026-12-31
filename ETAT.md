@@ -4,7 +4,9 @@
 
 **Q1 validée.** L’entreprise définit la personnalité et l’agent adapte ses réponses à chaque client dans ce cadre.
 
-**Prochaine décision • Q2.** Quel parcours détailler en premier, la vente en boutique ou le rendez-vous en agence ? Lire le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1) et les [questions restantes](QUESTIONS.md) avant de poursuivre.
+**Q2 validée.** D’abord les services (Studio Horizon), ensuite la boutique (Atelier Sable).
+
+**Prochaine décision • Q3.** Quel résultat commercial l’agent doit-il obtenir dans le premier scénario de services ? Lire le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1) et les [questions restantes](QUESTIONS.md) avant de poursuivre.
 
 ## Acquis
 

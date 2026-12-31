@@ -30,6 +30,10 @@ L’entreprise définit l’identité, les valeurs, le ton, le vocabulaire et le
 
 **Exemple pour la conception.** Si une marque impose le vouvoiement, l’agent le conserve même lorsque le client le tutoie. Il peut répondre en une phrase à une question de prix ou détailler un devis si le client le demande.
 
+### Q2 · Ordre de conception des parcours
+
+Le responsable produit a choisi de détailler d’abord le parcours B, une entreprise de services représentée par Studio Horizon. Le parcours A, la boutique Atelier Sable, suivra. Les deux exemples sont fictifs. L’ordre ne fixe pas encore le critère de réussite du premier scénario. [Validation dans le ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239176486).
+
 ### Organisation du travail
 
 Le responsable produit et son assistant de conception définissent ensemble le produit, une décision à la fois. Les autres agents interviendront à la construction, une fois la conception terminée et le passage au développement validé. Le choix du premier parcours sert à ordonner la conception.
