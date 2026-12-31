@@ -51,3 +51,4 @@ Linux x86_64, Node v24.24.0, SQLite intégré 3.54.1. Dans ce dossier exécuter 
 - [Étape 04 · Comparatif exécuté des SDK](etape04/README.md) et [test EVAL-17](etape04/revocation.mjs).
 - [Étape 05 · Recherche commerciale et décisions](etape05/README.md), preuves, commandes et limites.
 - [Comparaison des ordres d’arrivée](ordres.mjs) à exécuter séparément avec Node. Le script rejouer.sh ne couvre que les huit suites historiques.
+- [Étape 06 · Mémoire, recherche et oubli](etape06/README.md).
