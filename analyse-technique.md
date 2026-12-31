@@ -146,3 +146,7 @@ Le choix de modèle précis attend la mesure du coût et de la qualité. Un nouv
 - [OWASP, prévention des injections de consignes](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html)
 
 Ces références guident les contrôles. Elles ne démontrent ni la compatibilité des comptes clients ni la réussite de tests d’intégration.
+
+## EVAL-17 · Une approbation enregistrée ne garantit pas un droit actuel
+
+À chaque reprise et immédiatement avant un effet externe, le serveur commercial relit les autorisations courantes et confronte entreprise, dossier, action, montant, version, bénéficiaire, propriétaire et validité avec la décision humaine. Un retrait ou une source de droits indisponible bloque l’effet. Journaliser le motif, invalider la tâche concernée et ne jamais renvoyer automatiquement une écriture incertaine. Les SDK testés ne connaissent pas spontanément les changements du système externe. Conserver le [test de révocation](docs/recherche-commerciale/etape04/revocation.mjs) dans chaque recette d’adaptateur et étendre la vérification à la source réelle avant tout pilote. Voir [étape 05](docs/recherche-commerciale/etape05/README.md).

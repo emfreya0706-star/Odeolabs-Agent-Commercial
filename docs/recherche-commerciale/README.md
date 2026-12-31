@@ -45,3 +45,9 @@ Linux x86_64, Node v24.24.0, SQLite intégré 3.54.1. Dans ce dossier exécuter 
 - 12 · [Complément de couverture](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/3#issuecomment-8240089835)
 - 02, 12 · [Contre-exemples issus de la recherche](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/3#issuecomment-8240047131)
 - 05–11 · [Architecture proposée](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/3#issuecomment-8240064610)
+
+## Compléments déposés après le premier bilan
+
+- [Étape 04 · Comparatif exécuté des SDK](etape04/README.md) et [test EVAL-17](etape04/revocation.mjs).
+- [Étape 05 · Recherche commerciale et décisions](etape05/README.md), preuves, commandes et limites.
+- [Comparaison des ordres d’arrivée](ordres.mjs) à exécuter séparément avec Node. Le script rejouer.sh ne couvre que les huit suites historiques.
