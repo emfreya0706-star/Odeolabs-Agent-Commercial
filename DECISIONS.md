@@ -32,7 +32,13 @@ L’entreprise définit l’identité, les valeurs, le ton, le vocabulaire et le
 
 ### Q2 · Ordre de conception des parcours
 
-Le responsable produit a choisi de détailler d’abord le parcours B, une entreprise de services représentée par Studio Horizon. Le parcours A, la boutique Atelier Sable, suivra. Les deux exemples sont fictifs. L’ordre ne fixe pas encore le critère de réussite du premier scénario. [Validation dans le ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239176486).
+Le responsable produit a choisi de détailler d’abord le parcours B, une entreprise de services représentée par Studio Horizon. Le parcours A, la boutique Atelier Sable, suivra. Les deux exemples sont fictifs. La portée du premier scénario est précisée en Q3. [Validation dans le ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239176486).
+
+### Q3 · Services, accompagnement jusqu’au suivi après-vente (C)
+
+Le [choix C](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1#issuecomment-8239229430) inclut la qualification du besoin, du budget et du délai, le rendez-vous si utile, l’analyse du projet, la proposition, le devis et la négociation. L’agent accompagne ensuite les parties jusqu’à la signature du contrat, suit le paiement, transmet le dossier aux équipes opérationnelles et assure le suivi après-vente.
+
+L’entreprise configure les permissions par action. Les engagements sensibles restent soumis à validation humaine. L’accompagnement de la signature ne confère pas à l’agent le droit de signer à la place du client ou de l’entreprise. La portée du parcours est validée. Les critères de contrôle proposés dans le brief restent à détailler. Aucune opération réelle n’est lancée.
 
 ### Organisation du travail
 

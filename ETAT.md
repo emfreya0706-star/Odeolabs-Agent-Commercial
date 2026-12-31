@@ -6,7 +6,9 @@
 
 **Q2 validée.** D’abord les services (Studio Horizon), ensuite la boutique (Atelier Sable).
 
-**Prochaine décision • Q3.** Quel résultat commercial l’agent doit-il obtenir dans le premier scénario de services ? Lire le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1) et les [questions restantes](QUESTIONS.md) avant de poursuivre.
+**Q3 validée.** Niveau C pour les services, de la qualification au suivi après-vente, avec contrôle humain des engagements sensibles.
+
+**Prochaine décision • Q4.** Quelles informations l’entreprise doit-elle fournir pour que l’agent puisse traiter une prestation sur mesure ? Lire le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1) et les [questions restantes](QUESTIONS.md) avant de poursuivre.
 
 ## Acquis
 

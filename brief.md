@@ -17,12 +17,25 @@ L’entreprise définit la voix de sa marque et les limites de comportement. L�
 
 ## Ordre de conception validé
 
-| Scénario fictif | Résultat proposé à valider |
+| Scénario fictif | Périmètre du scénario |
 |---|---|
-| 1. Studio Horizon, services | Qualifier le besoin et réserver un seul créneau libre malgré une demande concurrente. Soumettre le prix à un responsable et annuler les relances inutiles. |
+| 1. Studio Horizon, services | Niveau C validé. Qualifier la demande, organiser un rendez-vous si utile, préparer et négocier l’offre, accompagner la signature et le paiement, transmettre le dossier et suivre le client après la vente. |
 | 2. Atelier Sable, boutique | Un article à 25 000 FCFA et 2 000 FCFA de livraison. Une seule commande et un seul lien simulé. Paiement marqué comme confirmé uniquement sur vérification du prestataire simulé. Stock cohérent. |
 
 Le parcours boutique permettra ensuite de vérifier que le même moteur sert deux métiers sans règles codées en dur par client.
+
+## Studio Horizon · Contrôles proposés pour la simulation
+
+La décision Q3 étend le scénario initial au-delà du rendez-vous. Les contrôles suivants sont des propositions de conception à tester avec des données fictives.
+
+| Étape | Preuve recherchée ou comportement attendu |
+|---|---|
+| Qualification et rendez-vous | Conserver le besoin, le budget et le délai connus. En cas de conflit, réserver un seul créneau effectivement libre. |
+| Devis et négociation | Relier la proposition à la version des tarifs. Attendre la validation du responsable pour un prix sur mesure et soumettre toute modification sensible à une nouvelle validation. |
+| Acceptation et signature | Distinguer accord sur le devis et signature du contrat. Vérifier la version du document et la confirmation de signature par les parties habilitées. |
+| Paiement | Vérifier auprès du prestataire la référence, le montant, la devise et le statut. Distinguer acompte et solde. Une capture ne suffit pas. |
+| Transmission | Vérifier les conditions de démarrage définies par l’entreprise. Transmettre une seule fois les engagements validés, les échéances et les points ouverts. Conserver la confirmation de réception. |
+| Après-vente | Arrêter les relances de vente devenues inutiles. Prévoir un suivi autorisé et orienter tout incident vers le responsable compétent. |
 
 ## Outils et limites
 
