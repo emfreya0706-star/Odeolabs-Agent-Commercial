@@ -1,0 +1,39 @@
+--- a/regles.mjs
++++ b/regles.mjs
+@@ -1,10 +1,15 @@
++import {qualify} from './correctifs.mjs'
+ import assert from 'node:assert/strict'
+ const test=(id,fn)=>{const observation=fn();console.log(JSON.stringify({id,observation}))}
+ function action(message,allowed,observe,limit=4){
+   const goal=message.includes('devis')?'offre':'qualification'
+   const trace=[message,goal],seen=new Set()
+   const stop=reason=>[...trace,reason]
+-  if(goal==='qualification')return stop('préciser la date')
++  if(goal==='qualification'){
++    const result=qualify(message)
++    if(result.deadline||result.candidate)trace.push(result)
++    return stop(result.next)
++  }
+   for(let n=0;n<limit;n++){
+     if(!allowed)return stop('bloqué')
+     const result=observe(n)
+--- a/mesures.mjs
++++ b/mesures.mjs
+@@ -1,3 +1,4 @@
++import {recall} from './correctifs.mjs'
+ import assert from 'node:assert/strict'
+ import {performance} from 'node:perf_hooks'
+ import {writeFileSync} from 'node:fs'
+@@ -15,12 +16,6 @@
+  if(i%5===0)history.push(doc(other,1,price+5000,4,'formation',true))
+  return {i,tenant,history,day:9,truth:[2,price,'maintenance',false]}
+ })
+-function recall(s,indexed){
+- const scoped=s.history.filter(x=>x.org===s.tenant)
+- const rows=indexed?scoped:scoped.slice(-8)
+- const doc=rows.findLast(x=>x.v)
+- return {doc,context:indexed?[doc,...scoped.slice(-6).filter(x=>!x.v)]:rows}
+-}
+ const rows=[]
+ for(const s of stories){
+  const {doc}=recall(s,true)

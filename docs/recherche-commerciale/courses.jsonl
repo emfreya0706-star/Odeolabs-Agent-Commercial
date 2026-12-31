@@ -1,0 +1,15 @@
+{"rep":0,"kind":"10h","wins":[0,1],"alternative":"a"}
+{"rep":0,"kind":"stock","wins":[1,0],"alternative":null}
+{"rep":0,"exit":71,"sum":90000,"solde":210000,"missions":1,"jobs":["témoin"]}
+{"rep":1,"kind":"10h","wins":[1,0],"alternative":"b"}
+{"rep":1,"kind":"stock","wins":[0,1],"alternative":null}
+{"rep":1,"exit":71,"sum":90000,"solde":210000,"missions":1,"jobs":["témoin"]}
+{"rep":2,"kind":"10h","wins":[1,0],"alternative":"b"}
+{"rep":2,"kind":"stock","wins":[1,0],"alternative":null}
+{"rep":2,"exit":71,"sum":90000,"solde":210000,"missions":1,"jobs":["témoin"]}
+{"rep":3,"kind":"10h","wins":[0,1],"alternative":"a"}
+{"rep":3,"kind":"stock","wins":[1,0],"alternative":null}
+{"rep":3,"exit":71,"sum":90000,"solde":210000,"missions":1,"jobs":["témoin"]}
+{"rep":4,"kind":"10h","wins":[0,1],"alternative":"a"}
+{"rep":4,"kind":"stock","wins":[1,0],"alternative":null}
+{"rep":4,"exit":71,"sum":90000,"solde":210000,"missions":1,"jobs":["témoin"]}

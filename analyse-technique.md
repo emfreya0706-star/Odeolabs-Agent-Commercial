@@ -1,5 +1,7 @@
 # Analyse technique V1
 
+**Proposition issue de la [recherche](docs/recherche-commerciale/architecture.md).** Conserver une boucle explicite et un unique auteur des réponses. Lire la plus haute révision autorisée par entreprise, dossier et offre. En cas de conflit, expiration ou annulation, suspendre sans repli sur une ancienne version. Lier chaque accord à la cible et à la version. Vérifier les échéances déjà données avant de questionner. Une mission stable reçoit des avenants distincts. Un statut terminal ne prouve pas une signature. Ces mécanismes restent à éprouver avec modèle, stockage et adaptateurs cibles.
+
 [Produit](docs/cahier-des-charges-v1.md) · [Plan des lots](plan.md) · [Scénarios](tests/matrice.md)
 
 ## Décision de conception

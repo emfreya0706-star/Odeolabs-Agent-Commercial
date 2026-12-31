@@ -1,5 +1,7 @@
 # Où reprendre
 
+**Proposition de reprise après la [mission 3](docs/recherche-commerciale/README.md).** Le cadrage reste acquis. Architecture non validée et construction suspendue. Le laboratoire de recherche contient des essais partiels pour 45 scénarios, aucun parcours produit certifié. Consulter la couverture actualisée et les deux régressions avant toute décision de lancement.
+
 **31 décembre 2026 · Conception terminée · Construction non lancée**
 
 Les décisions Q1 à Q9 sont consignées dans le [registre](DECISIONS.md). Le responsable produit a demandé une clôture groupée. Les agents suivants peuvent reprendre directement au [plan de construction](plan.md) lorsque le lancement est donné.
