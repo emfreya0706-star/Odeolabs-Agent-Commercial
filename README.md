@@ -10,7 +10,7 @@ Un commercial IA suit une demande de la première question jusqu’à la command
 
 1. Lire [les consignes communes](AGENTS.md), [l’état courant](ETAT.md) et [les décisions](DECISIONS.md) depuis la dernière version de `main`.
 2. Regarder les [tickets actifs](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22AC-IA%22) et les [PR ouvertes](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22AC-IA%22), y compris les derniers commentaires. Une branche peut contenir des travaux encore absents de `main`.
-3. Pour poursuivre avec le responsable produit, poser uniquement la première question non résolue. Pour contribuer en parallèle, prendre une tâche libre et délimiter les fichiers concernés.
+3. Consulter le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1). Le responsable produit et l’assistant de conception avancent une question à la fois. La construction par les autres agents attend la validation du cadrage et du lancement du développement.
 
 ## Documents de travail
 

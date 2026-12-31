@@ -22,6 +22,18 @@
 
 **À préciser plus tard.** La correction humaine, l’analyse des expériences, la formation continue et la recherche autonome ont été proposées comme moyens d’apprentissage. L’accord explicite portait sur les simulations et le principe d’amélioration supervisée. Les droits de recherche et de modification durable restent à définir.
 
+## 31 décembre 2026 · [Cadrage produit #1](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1)
+
+### Q1 · Personnalité adaptative et personnalisable (C + D)
+
+L’entreprise définit l’identité, les valeurs, le ton, le vocabulaire et les limites de comportement du commercial. L’agent adapte son langage, la longueur de sa réponse et son approche à l’interlocuteur, dans les limites fixées par la marque. La personnalisation du discours ne change ni les prix ni les permissions.
+
+**Exemple pour la conception.** Si une marque impose le vouvoiement, l’agent le conserve même lorsque le client le tutoie. Il peut répondre en une phrase à une question de prix ou détailler un devis si le client le demande.
+
+### Organisation du travail
+
+Le responsable produit et son assistant de conception définissent ensemble le produit, une décision à la fois. Les autres agents interviendront à la construction, une fois la conception terminée et le passage au développement validé. Le choix du premier parcours sert à ordonner la conception.
+
 ## Ajouter une décision
 
 Pour chaque nouveau choix, ajouter la date, la question concernée, le choix explicite, son effet sur le produit et le lien vers le ticket ou la PR. Indiquer si la décision remplace un choix antérieur. Conserver la trace de l’ancien choix. Les recommandations non validées restent dans QUESTIONS.md.

@@ -11,6 +11,10 @@ Une demande commerciale peut rester sans suite après un premier échange, un de
 
 Le prospect B2B ou B2C communique avec un interlocuteur principal. Le responsable configure ses limites, suit les dossiers et valide les exceptions. Odéolabs assure la mise en place et le support autorisé. Un message entrant, un événement vérifié ou une tâche programmée peuvent déclencher le travail.
 
+## Personnalité du commercial
+
+L’entreprise définit la voix de sa marque et les limites de comportement. L’agent ajuste le ton et le niveau de détail à la personne dans ce cadre. Voir [la décision Q1](DECISIONS.md).
+
 ## Première démonstration à choisir
 
 | Scénario fictif | Résultat attendu |

@@ -1,8 +1,10 @@
 # Où reprendre
 
-**29 décembre 2026 · Cadrage produit en cours**
+**31 décembre 2026 · Cadrage produit en cours**
 
-**Prochaine décision :** la personnalité du commercial. Le responsable produit n’a pas encore confirmé la proposition C + D. Lire [la première question](QUESTIONS.md) puis vérifier les [tickets ouverts](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22AC-IA%22) et [PR en attente](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/pulls?q=is%3Apr+is%3Aopen+in%3Atitle+%22AC-IA%22) pour les réponses plus récentes. Si l’agent est chargé du dialogue et que le point est encore ouvert, poser cette seule question.
+**Q1 validée.** L’entreprise définit la personnalité et l’agent adapte ses réponses à chaque client dans ce cadre.
+
+**Prochaine décision • Q2.** Quel parcours détailler en premier, la vente en boutique ou le rendez-vous en agence ? Lire le [ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1) et les [questions restantes](QUESTIONS.md) avant de poursuivre.
 
 ## Acquis
 
@@ -10,7 +12,9 @@
 - [Le cahier initial](docs/cahier-des-charges-v0.1.md) décrit deux parcours fictifs et 18 scénarios. [La fiche prix](competences/objection-prix.md) ajoute huit cas spécifiques. Les tests de l’agent restent à exécuter.
 - Le dossier GitHub est le point de reprise partagé. L’historique des modifications reste dans les commits, les tickets et les revues.
 
-## Travaux parallèles possibles
+## Organisation de la conception
+
+Le responsable produit et son assistant de conception poursuivent ensemble le cadrage. Les autres agents attendent le passage à la construction. Le tableau indique les sujets à couvrir, sans attribution de mission parallèle.
 
 | Sujet | Fichiers réservés à la tâche | Résultat attendu |
 |---|---|---|
@@ -22,4 +26,4 @@ Les tickets font foi pour les personnes ou sessions déjà mobilisées. Seul le 
 
 ## À venir
 
-Après le ton, choisir entre la vente en boutique et le rendez-vous en agence. Préparer ensuite l’analyse technique et le plan du premier parcours. Aucune validation de build ou de déploiement n’est enregistrée dans ce dossier.
+Documenter les deux parcours dans l’ordre choisi, compléter les règles métier, les outils, l’interface et les tests, puis valider l’analyse technique et le plan avant de lancer la construction. Aucun développement ni déploiement n’est lancé.

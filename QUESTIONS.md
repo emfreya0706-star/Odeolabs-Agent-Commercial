@@ -4,25 +4,13 @@
 
 Poser une seule question par échange. Enregistrer la réponse dans le ticket de cadrage, puis déplacer le choix validé vers le registre des décisions. Conserver la numérotation pour les références.
 
-### Question 1 · Personnalité
-
-> On reprend à la personnalité de l’agent. Imaginons qu’un client écrive « C’est combien avec livraison ? » et qu’un autre demande un devis détaillé. L’entreprise pourrait fixer le ton de sa marque, puis l’agent adapterait la longueur et le vocabulaire de chaque réponse.
->
-> **A.** Ton professionnel et formel.  
-> **B.** Ton chaleureux et décontracté.  
-> **C.** Ton adapté à chaque interlocuteur.  
-> **D.** Personnalité configurée par chaque entreprise.
->
-> Je recommande **C + D**. L’entreprise fixe les limites, par exemple le vouvoiement ou l’usage des emojis. L’agent s’adapte à l’intérieur de ces limites et se présente clairement comme une IA.
->
-> **Tu retiens C + D ou tu préfères une autre combinaison ?**
+**Q1 résolue le 31 décembre 2026.** [Personnalité C + D](DECISIONS.md) · [Ticket de cadrage](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/1)
 
 ### Avant le premier prototype
 
 | N° | Question à poser | Recommandation de départ |
 |---|---|---|
-| 1 | Quelle personnalité retenir pour l’agent ? | Reprendre le message proposé en tête de ce dossier. |
-| 2 | Quel parcours veux-tu voir fonctionner en premier, une vente en boutique ou un rendez-vous en agence ? | Commencer par Atelier Sable. Le montant, le stock et les doublons se vérifient facilement. Studio Horizon servira ensuite à tester le même moteur sur un autre métier. |
+| 2 | Quel parcours veux-tu détailler en premier, une vente en boutique ou un rendez-vous en agence ? | Commencer par Atelier Sable. Le montant, le stock et les doublons se vérifient facilement. Studio Horizon servira ensuite à tester le même moteur sur un autre métier. |
 | 3 | Quel résultat précis doit prouver que la première démonstration est réussie ? | Pour la boutique, une seule commande à 27 000 F CFA, paiement simulé vérifié et stock correct. Pour l’agence, un créneau réellement libre et une estimation transmise pour validation. |
 | 4 | Quelles informations l’entreprise devra-t-elle fournir pour rendre ce parcours possible ? | Définir un petit formulaire avec catalogue ou prestations, tarifs, horaires, conditions, règles et responsable. Commencer par des données fictives. |
 | 5 | Quelles actions de ce parcours l’agent peut-il exécuter seul et lesquelles exigent ton accord ? | Décider action par action. Clarifier notamment les remises, les modifications de devis et les validations en attente. Un seuil de démonstration ne vaut pas règle générale. |
