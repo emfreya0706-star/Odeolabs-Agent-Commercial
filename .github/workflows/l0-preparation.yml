@@ -1,0 +1,23 @@
+name: Vérifier le laboratoire L0
+on:
+  push:
+    branches: [agent-commercial/8-preparation-l0]
+    paths:
+      - '.github/workflows/l0-preparation.yml'
+      - 'docs/preparation-l0/verifier.sh'
+permissions: {}
+jobs:
+  preuve:
+    if: github.repository == 'emfreya0706-star/Odeolabs-Agent-Commercial'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Reprendre uniquement le script de ce commit public
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q source
+          git -C source fetch -q --depth=1 https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial.git "$GITHUB_SHA"
+          test "$(git -C source rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git -C source show "$GITHUB_SHA:docs/preparation-l0/verifier.sh" > verifier.sh
+          bash verifier.sh
