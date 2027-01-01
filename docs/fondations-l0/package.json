@@ -1,0 +1,1 @@
+{"name":"odeolabs-preuve-l0","private":true,"type":"module","scripts":{"test":"tsc -p tsconfig.json && sh laboratoire.sh"},"dependencies":{"@embedded-postgres/linux-x64":"18.7.0-beta.19","@types/node":"24.19.5","@types/pg":"8.23.1","pg":"8.23.1","typescript":"5.9.3"}}

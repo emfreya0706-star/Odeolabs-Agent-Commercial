@@ -1,0 +1,4 @@
+{"postgres":"18.7","node":"v24.24.0"}
+{"role":"studio","visible":1,"foreignUpdate":0,"blocked":5}
+{"role":"atelier","visible":1,"foreignUpdate":0,"blocked":5}
+{"rollback":"ok","contended":10,"rowsPerOrg":1}
