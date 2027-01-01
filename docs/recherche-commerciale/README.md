@@ -53,3 +53,4 @@ Linux x86_64, Node v24.24.0, SQLite intégré 3.54.1. Dans ce dossier exécuter 
 - [Comparaison des ordres d’arrivée](ordres.mjs) à exécuter séparément avec Node. Le script rejouer.sh ne couvre que les huit suites historiques.
 - [Étape 06 · Mémoire, recherche et oubli](etape06/README.md).
 - [Étape 07 · Du besoin à la vente, reprise à J+2](etape07/README.md).
+- [Étape 08 · Outils, connecteurs et MCP](etape08/README.md).
