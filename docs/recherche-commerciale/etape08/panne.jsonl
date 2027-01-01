@@ -1,0 +1,4 @@
+{"failure":"before","status":"disconnected","proof":"unknown","action":"transfert","effects":0}
+{"failure":"after","status":"disconnected","proof":"confirmed","action":"terminé","effects":1}
+{"failure":"malformed","status":"unknown","proof":"confirmed","action":"terminé","effects":1}
+{"concurrentPairs":10,"receiptsPerPair":1,"revocation":"blocked","separateOrganizations":true}
