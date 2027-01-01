@@ -1,5 +1,7 @@
 # Najama · Mission 3 · Dossier de recherche
 
+**Mise à jour du 1er janvier 2027** · [Avis technique de passage à L0 et bilan des 12 chantiers](passage-l0.md). Les avis datés ci-dessous sont conservés pour historique.
+
 **Avis au 31 décembre 2026 : maintenir L0 en attente.** Le cadrage fournit un parcours cohérent. Les doubles permettent de comparer des mécanismes isolés. Leurs succès ne valident ni la compréhension du français, ni les composants choisis, ni la chaîne commerciale. Deux contre-exemples externes ont invalidé une généralisation du premier essai. La correction est intégrée au laboratoire local seulement.
 
 ## Lecture recommandée
