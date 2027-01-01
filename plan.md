@@ -62,3 +62,9 @@ Si le dénominateur est nul, afficher « non disponible ». Séparer ventes assi
 **Budget.** Configurer un plafond par entreprise, une limite par tâche, un budget de simulation distinct et un seuil d’alerte. Estimer avant appel, réserver le montant, rapprocher la dépense réelle et libérer le reliquat. Aucun plafond configuré implique zéro dépense réelle. Comparer les modèles sur le même lot avant de choisir celui qui satisfait les critères au meilleur coût total. Facturation envisagée par installation puis abonnement, avec volume inclus et éventuel dépassement préalablement accepté. Fixer les prix après mesure des volumes, coûts, support et marge cible.
 
 **Incident.** Suspendre les effets concernés, conserver les identifiants de preuve, prévenir le responsable, rapprocher les opérations incertaines, restaurer la dernière version validée et rejouer les cas de régression. Réactiver progressivement après revue. Aucun retour arrière logiciel ne doit renvoyer un message ou réexécuter un encaissement.
+
+## Programme d’exécution collaboratif
+
+[Tableau des huit lots](https://github.com/emfreya0706-star/Odeolabs-Agent-Commercial/issues/6) · [Tâches, dépendances et preuves](docs/execution/README.md) · [Fonctionnement de l’agent et régressions](docs/execution/decisions.md)
+
+Le programme détaille ce plan. L’ouverture des tickets prépare la coordination. Le lancement du socle et l’autorisation du pilote restent deux décisions distinctes.
