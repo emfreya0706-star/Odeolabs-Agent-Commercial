@@ -1,0 +1,4 @@
+{"name":"missing","decision":"schema"}
+{"name":"wrongType","decision":"schema"}
+{"name":"wrongAmount","decision":"business"}
+{"name":"valid","decision":"ok"}

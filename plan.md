@@ -1,5 +1,7 @@
 # Plan de construction et de pilote
 
+**Proposition de correction avant L0 · [mission 3](docs/recherche-commerciale/README.md).** Maintenir le lancement en attente de revue produit. Préparer un essai séparé avec modèle autorisé et données fictives. L0, si autorisé, doit installer les fixtures de révocation, révisions hors ordre et concurrence. L1 doit prouver l’isolation PostgreSQL et les refus par rôle. L3 doit vérifier les signatures exactes et les avenants. L5 doit couvrir OPS-07 sur mobile. L6 conserve les dialogues inédits et la revue indépendante. Aucun assouplissement de la recette.
+
 **Document de préparation uniquement.** Le responsable produit déclenche la construction séparément. La conception est terminée. Aucun agent n’a de mission d’exécution active au titre de ce plan.
 
 [Spécification](docs/cahier-des-charges-v1.md) · [Analyse](analyse-technique.md) · [Recette](tests/matrice.md)

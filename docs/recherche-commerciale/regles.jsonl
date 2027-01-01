@@ -1,0 +1,7 @@
+{"id":"boucle","observation":[["Mon devis ?","offre",["lire offre",{"state":"ok","price":300000,"v":2}],"attendre approbation"],["Un site vitrine","qualification","préciser la date"],["Mon devis","offre","bloqué"],["Mon devis","offre",["lire offre",{"state":"retryable_error"}],["lire offre",{"state":"retryable_error"}],"transfert répétition"],["Mon devis","offre",["lire offre",{"state":"conflict","v":0}],["lire offre",{"state":"conflict","v":1}],["lire offre",{"state":"conflict","v":2}],["lire offre",{"state":"conflict","v":3}],"transfert plafond"],["Mon devis","offre",["lire offre",{"state":"unknown"}],"rapprocher"]]}
+{"id":"accord","observation":["attente","bloqué","attente","autorisé","attente","attente","attente","attente","attente"]}
+{"id":"paiement","observation":{"credit":[["deposit1",90000],["balance1",210000]],"missions":1,"reminder":false}}
+{"id":"rapprochement","observation":[{"writes":1,"reads":2,"end":"confirmé"},{"writes":1,"reads":3,"end":"humain"}]}
+{"id":"suivi","observation":{"due":"2027-01-04T09:00:00.000Z","stop":{"v":1,"task":null,"consent":false,"human":false,"closed":false,"paused":false,"right":true,"count":0},"witness":{"v":1,"task":null,"consent":true,"human":false,"closed":false,"paused":false,"right":true,"count":1}}}
+{"id":"boutique","observation":["inconnu","rupture",27000,25750,"validation"]}
+{"id":"route","observation":[null,"b"]}

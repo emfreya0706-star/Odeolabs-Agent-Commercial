@@ -1,0 +1,6 @@
+{"name":"calculate_quote","verified":["shape","extra","scope","missing","null","revoked"]}
+{"name":"book_appointment","verified":["shape","extra","scope","missing","null","revoked"]}
+{"name":"check_signature","verified":["shape","extra","scope","missing","null","revoked"]}
+{"name":"check_payment","verified":["shape","extra","scope","missing","null","revoked"]}
+{"name":"upsert_lead","verified":["shape","extra","scope","missing","null","revoked"]}
+{"changes":["création","attente","avenant","ignoré","ignoré"],"tests":["public","consent","incident","identity","intake"]}

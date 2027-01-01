@@ -1,5 +1,7 @@
 # Analyse technique V1
 
+**Proposition issue de la [recherche](docs/recherche-commerciale/architecture.md).** Conserver une boucle explicite et un unique auteur des réponses. Lire la plus haute révision autorisée par entreprise, dossier et offre. En cas de conflit, expiration ou annulation, suspendre sans repli sur une ancienne version. Lier chaque accord à la cible et à la version. Vérifier les échéances déjà données avant de questionner. Une mission stable reçoit des avenants distincts. Un statut terminal ne prouve pas une signature. Ces mécanismes restent à éprouver avec modèle, stockage et adaptateurs cibles.
+
 [Produit](docs/cahier-des-charges-v1.md) · [Plan des lots](plan.md) · [Scénarios](tests/matrice.md)
 
 ## Décision de conception
@@ -144,3 +146,7 @@ Le choix de modèle précis attend la mesure du coût et de la qualité. Un nouv
 - [OWASP, prévention des injections de consignes](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html)
 
 Ces références guident les contrôles. Elles ne démontrent ni la compatibilité des comptes clients ni la réussite de tests d’intégration.
+
+## EVAL-17 · Une approbation enregistrée ne garantit pas un droit actuel
+
+À chaque reprise et immédiatement avant un effet externe, le serveur commercial relit les autorisations courantes et confronte entreprise, dossier, action, montant, version, bénéficiaire, propriétaire et validité avec la décision humaine. Un retrait ou une source de droits indisponible bloque l’effet. Journaliser le motif, invalider la tâche concernée et ne jamais renvoyer automatiquement une écriture incertaine. Les SDK testés ne connaissent pas spontanément les changements du système externe. Conserver le [test de révocation](docs/recherche-commerciale/etape04/revocation.mjs) dans chaque recette d’adaptateur et étendre la vérification à la source réelle avant tout pilote. Voir [étape 05](docs/recherche-commerciale/etape05/README.md).

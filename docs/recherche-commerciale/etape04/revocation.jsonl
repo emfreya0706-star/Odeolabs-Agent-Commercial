@@ -1,0 +1,52 @@
+{"adapter":"simple","name":"témoin","reason":"autorisé","reads":1,"effects":1}
+{"adapter":"simple","name":"droit","reason":"retiré","reads":1,"effects":0}
+{"adapter":"simple","name":"expiration","reason":"expiré","reads":1,"effects":0}
+{"adapter":"simple","name":"panne","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"simple","name":"champ absent","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"simple","name":"version","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"amount","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"target","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"org","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"caseId","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"action","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"owner","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"simple","name":"generation","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"témoin","reason":"autorisé","reads":1,"effects":1}
+{"adapter":"openai","name":"droit","reason":"retiré","reads":1,"effects":0}
+{"adapter":"openai","name":"expiration","reason":"expiré","reads":1,"effects":0}
+{"adapter":"openai","name":"panne","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"openai","name":"champ absent","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"openai","name":"version","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"amount","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"target","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"org","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"caseId","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"action","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"owner","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"openai","name":"generation","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"témoin","reason":"autorisé","reads":1,"effects":1}
+{"adapter":"graph","name":"droit","reason":"retiré","reads":1,"effects":0}
+{"adapter":"graph","name":"expiration","reason":"expiré","reads":1,"effects":0}
+{"adapter":"graph","name":"panne","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"graph","name":"champ absent","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"graph","name":"version","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"amount","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"target","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"org","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"caseId","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"action","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"owner","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"graph","name":"generation","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"témoin","reason":"autorisé","reads":1,"effects":1}
+{"adapter":"vercel","name":"droit","reason":"retiré","reads":1,"effects":0}
+{"adapter":"vercel","name":"expiration","reason":"expiré","reads":1,"effects":0}
+{"adapter":"vercel","name":"panne","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"vercel","name":"champ absent","reason":"invérifiable","reads":1,"effects":0}
+{"adapter":"vercel","name":"version","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"amount","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"target","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"org","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"caseId","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"action","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"owner","reason":"périmètre modifié","reads":1,"effects":0}
+{"adapter":"vercel","name":"generation","reason":"périmètre modifié","reads":1,"effects":0}

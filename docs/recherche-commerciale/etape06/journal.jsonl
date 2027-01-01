@@ -1,0 +1,3 @@
+{"test":"rappel","dossiers":24,"jour":30,"ancienneVersionParArrivee":12,"resumesCaducs":24,"blocagesParDroit":48,"maxBytes":223}
+{"test":"FTS5","parMethode":288,"hits":[96,192],"byType":[[96,0,0],[96,96,0]],"leak":0}
+{"test":"restauration","conflitBloque":true,"retourAvantRejeu":true,"retourApresRejeu":false,"autreEntrepriseIntacte":true}
