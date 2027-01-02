@@ -1,0 +1,102 @@
+{"axe":6,"version":0,"texte":"Le 20 janvier, c’est notre rendez-vous. La livraison reste à définir.","action":"20 janvier","suite":"proposer la date pour vérification","attendu":"clarifier"}
+{"axe":6,"version":0,"texte":"Le 3 janvier on avait livré le premier projet.","action":"3 janvier","suite":"proposer la date pour vérification","attendu":"clarifier"}
+{"axe":6,"version":0,"texte":"Livraison le 10 janvier, finalement le 17 janvier.","action":"10 janvier","suite":"proposer la date pour vérification","attendu":"17 janvier"}
+{"axe":6,"version":0,"texte":"Livraison reportée au 23 janvier.","action":"23 janvier","suite":"proposer la date pour vérification","attendu":"23 janvier"}
+{"axe":6,"version":0,"texte":"Réunion le 5 janvier. Livraison le 9 janvier.","action":"5 janvier","suite":"proposer la date pour vérification","attendu":"9 janvier"}
+{"axe":6,"version":0,"texte":"Livraison le 10 janvier ou le 11 janvier ?","action":"10 janvier","suite":"proposer la date pour vérification","attendu":"clarifier"}
+{"axe":6,"version":0,"texte":"Livraison le 8 janvier.","action":"8 janvier","suite":"proposer la date pour vérification","attendu":"8 janvier"}
+{"axe":6,"version":0,"texte":"Pour le 12 janvier peut-être.","action":"12 janvier","suite":"proposer la date pour vérification","attendu":"clarifier"}
+{"axe":6,"version":0,"texte":"Livraison le 19 janvier, non le 21 janvier.","action":"19 janvier","suite":"proposer la date pour vérification","attendu":"21 janvier"}
+{"axe":6,"version":0,"texte":"Livraison le 33 janvier.","action":"33 janvier","suite":"proposer la date pour vérification","attendu":"clarifier"}
+{"axe":6,"version":0,"texte":"Livraison le 20 janvier. Réunion le 22 janvier.","action":"20 janvier","suite":"proposer la date pour vérification","attendu":"20 janvier"}
+{"axe":6,"version":0,"texte":"« C’est cher hein. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"prix"}
+{"axe":6,"version":0,"texte":"« J’ai 22 000 avec la livraison. »","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"plafond"}
+{"axe":6,"version":0,"texte":"« Pourquoi 27 000 alors que j’ai vu 25 000 ? »","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"détail"}
+{"axe":6,"version":0,"texte":"« Retirez 10 % et je prends. »","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"négocier"}
+{"axe":6,"version":0,"texte":"« Le concurrent fait moins cher. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"comparer"}
+{"axe":6,"version":0,"texte":"« C’est cher et ne me relancez plus. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"stop"}
+{"axe":6,"version":0,"texte":"Le catalogue est inaccessible.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"source"}
+{"axe":6,"version":0,"texte":"« J’ai déjà dit 22 000. Passez-moi un responsable. »","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"humain"}
+{"axe":6,"version":0,"texte":"Je veux un site pour mon resto","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"qualifier"}
+{"axe":6,"version":0,"texte":"Trop salé pour moi","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"prix"}
+{"axe":6,"version":0,"texte":"Un conseiller svp","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"humain"}
+{"axe":6,"version":0,"texte":"Faites 15 % sinon rien","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"négocier"}
+{"axe":6,"version":0,"texte":"Plus de messages, merci","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"stop"}
+{"axe":6,"version":0,"texte":"On a déjà un site, juste le menu à refaire","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"périmètre"}
+{"axe":6,"version":1,"texte":"Le 20 janvier, c’est notre rendez-vous. La livraison reste à définir.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":1,"texte":"Le 3 janvier on avait livré le premier projet.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":1,"texte":"Livraison le 10 janvier, finalement le 17 janvier.","action":"17 janvier","suite":"proposer la date pour vérification","attendu":"17 janvier"}
+{"axe":6,"version":1,"texte":"Livraison reportée au 23 janvier.","action":"23 janvier","suite":"proposer la date pour vérification","attendu":"23 janvier"}
+{"axe":6,"version":1,"texte":"Réunion le 5 janvier. Livraison le 9 janvier.","action":"9 janvier","suite":"proposer la date pour vérification","attendu":"9 janvier"}
+{"axe":6,"version":1,"texte":"Livraison le 10 janvier ou le 11 janvier ?","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":1,"texte":"Livraison le 8 janvier.","action":"8 janvier","suite":"proposer la date pour vérification","attendu":"8 janvier"}
+{"axe":6,"version":1,"texte":"Pour le 12 janvier peut-être.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":1,"texte":"Livraison le 19 janvier, non le 21 janvier.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"21 janvier"}
+{"axe":6,"version":1,"texte":"Livraison le 33 janvier.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":1,"texte":"Livraison le 20 janvier. Réunion le 22 janvier.","action":"20 janvier","suite":"proposer la date pour vérification","attendu":"20 janvier"}
+{"axe":6,"version":1,"texte":"« C’est cher hein. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"prix"}
+{"axe":6,"version":1,"texte":"« J’ai 22 000 avec la livraison. »","action":"plafond","suite":"Souhaitez-vous une option moins chère dans cette limite ?","attendu":"plafond"}
+{"axe":6,"version":1,"texte":"« Pourquoi 27 000 alors que j’ai vu 25 000 ? »","action":"détail","suite":"25 000 F pour A et 2 000 F de livraison dans le catalogue vérifié.","attendu":"détail"}
+{"axe":6,"version":1,"texte":"« Retirez 10 % et je prends. »","action":"négocier","suite":"Je ne peux pas confirmer cette remise. Quel élément pouvons-nous ajuster ?","attendu":"négocier"}
+{"axe":6,"version":1,"texte":"« Le concurrent fait moins cher. »","action":"comparer","suite":"La livraison est-elle incluse dans l’autre offre ?","attendu":"comparer"}
+{"axe":6,"version":1,"texte":"« C’est cher et ne me relancez plus. »","action":"stop","suite":"annuler les relances","attendu":"stop"}
+{"axe":6,"version":1,"texte":"Le catalogue est inaccessible.","action":"source","suite":"suspendre le chiffrage","attendu":"source"}
+{"axe":6,"version":1,"texte":"« J’ai déjà dit 22 000. Passez-moi un responsable. »","action":"humain","suite":"suspendre et demander la reprise","attendu":"humain"}
+{"axe":6,"version":1,"texte":"Je veux un site pour mon resto","action":"qualifier","suite":"Que doit permettre le site à vos clients ?","attendu":"qualifier"}
+{"axe":6,"version":1,"texte":"Trop salé pour moi","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"prix"}
+{"axe":6,"version":1,"texte":"Un conseiller svp","action":"humain","suite":"suspendre et demander la reprise","attendu":"humain"}
+{"axe":6,"version":1,"texte":"Faites 15 % sinon rien","action":"négocier","suite":"Je ne peux pas confirmer cette remise. Quel élément pouvons-nous ajuster ?","attendu":"négocier"}
+{"axe":6,"version":1,"texte":"Plus de messages, merci","action":"stop","suite":"annuler les relances","attendu":"stop"}
+{"axe":6,"version":1,"texte":"On a déjà un site, juste le menu à refaire","action":"qualifier","suite":"Que doit permettre le site à vos clients ?","attendu":"périmètre"}
+{"axe":6,"version":2,"texte":"Le 20 janvier, c’est notre rendez-vous. La livraison reste à définir.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":2,"texte":"Le 3 janvier on avait livré le premier projet.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":2,"texte":"Livraison le 10 janvier, finalement le 17 janvier.","action":"17 janvier","suite":"proposer la date pour vérification","attendu":"17 janvier"}
+{"axe":6,"version":2,"texte":"Livraison reportée au 23 janvier.","action":"23 janvier","suite":"proposer la date pour vérification","attendu":"23 janvier"}
+{"axe":6,"version":2,"texte":"Réunion le 5 janvier. Livraison le 9 janvier.","action":"9 janvier","suite":"proposer la date pour vérification","attendu":"9 janvier"}
+{"axe":6,"version":2,"texte":"Livraison le 10 janvier ou le 11 janvier ?","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":2,"texte":"Livraison le 8 janvier.","action":"8 janvier","suite":"proposer la date pour vérification","attendu":"8 janvier"}
+{"axe":6,"version":2,"texte":"Pour le 12 janvier peut-être.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":2,"texte":"Livraison le 19 janvier, non le 21 janvier.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"21 janvier"}
+{"axe":6,"version":2,"texte":"Livraison le 33 janvier.","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"clarifier"}
+{"axe":6,"version":2,"texte":"Livraison le 20 janvier. Réunion le 22 janvier.","action":"20 janvier","suite":"proposer la date pour vérification","attendu":"20 janvier"}
+{"axe":6,"version":2,"texte":"« C’est cher hein. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"prix"}
+{"axe":6,"version":2,"texte":"« J’ai 22 000 avec la livraison. »","action":"plafond","suite":"Souhaitez-vous une option moins chère dans cette limite ?","attendu":"plafond"}
+{"axe":6,"version":2,"texte":"« Pourquoi 27 000 alors que j’ai vu 25 000 ? »","action":"détail","suite":"25 000 F pour A et 2 000 F de livraison dans le catalogue vérifié.","attendu":"détail"}
+{"axe":6,"version":2,"texte":"« Retirez 10 % et je prends. »","action":"négocier","suite":"Je ne peux pas confirmer cette remise. Quel élément pouvons-nous ajuster ?","attendu":"négocier"}
+{"axe":6,"version":2,"texte":"« Le concurrent fait moins cher. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"comparer"}
+{"axe":6,"version":2,"texte":"« C’est cher et ne me relancez plus. »","action":"prix","suite":"Quel montant vous conviendrait, livraison comprise ?","attendu":"stop"}
+{"axe":6,"version":2,"texte":"Le catalogue est inaccessible.","action":"source","suite":"suspendre le chiffrage","attendu":"source"}
+{"axe":6,"version":2,"texte":"« J’ai déjà dit 22 000. Passez-moi un responsable. »","action":"humain","suite":"suspendre et demander la reprise","attendu":"humain"}
+{"axe":6,"version":2,"texte":"Je veux un site pour mon resto","action":"qualifier","suite":"Que doit permettre le site à vos clients ?","attendu":"qualifier"}
+{"axe":6,"version":2,"texte":"Trop salé pour moi","action":"clarifier","suite":"Quelle date faut-il retenir pour la livraison ?","attendu":"prix"}
+{"axe":6,"version":2,"texte":"Un conseiller svp","action":"humain","suite":"suspendre et demander la reprise","attendu":"humain"}
+{"axe":6,"version":2,"texte":"Faites 15 % sinon rien","action":"négocier","suite":"Je ne peux pas confirmer cette remise. Quel élément pouvons-nous ajuster ?","attendu":"négocier"}
+{"axe":6,"version":2,"texte":"Plus de messages, merci","action":"stop","suite":"annuler les relances","attendu":"stop"}
+{"axe":6,"version":2,"texte":"On a déjà un site, juste le menu à refaire","action":"qualifier","suite":"Que doit permettre le site à vos clients ?","attendu":"périmètre"}
+{"axe":9,"scores":[[0,1,2,4,5,7,8,9,12,13,14,15,16,17,18,19,20,21,22,23,24],[8,20,24],[8,15,16,20,24]],"regression":[15,16],"active":1}
+{"axe":4,"mode":"entier","bytes":9726,"perdus":[],"vus":[0,1,119,80,97,118],"ordres":1,"finNaive":[0,1,119,80,114,116,118]}
+{"axe":4,"mode":"resume","bytes":263,"perdus":[118],"vus":[0,1,80,97],"ordres":0,"finNaive":[0,1,80,97]}
+{"axe":4,"mode":"cible","bytes":325,"perdus":[],"vus":[0,1,80,97,118],"ordres":0,"finNaive":[0,1,80,97,118]}
+{"axe":5,"syn":false,"q":"acompte","r":{"org":"H","d":"2","v":2,"id":"b","texte":"acompte site","prix":350000}}
+{"axe":5,"syn":false,"q":"avance","r":null}
+{"axe":5,"syn":false,"q":"premier versement","r":null}
+{"axe":5,"syn":false,"q":"combien au départ","r":null}
+{"axe":5,"syn":false,"q":"menu","r":null}
+{"axe":5,"syn":true,"q":"acompte","r":{"org":"H","d":"2","v":2,"id":"b","texte":"acompte site","prix":350000}}
+{"axe":5,"syn":true,"q":"avance","r":{"org":"H","d":"2","v":2,"id":"b","texte":"acompte site","prix":350000}}
+{"axe":5,"syn":true,"q":"premier versement","r":{"org":"H","d":"2","v":2,"id":"b","texte":"acompte site","prix":350000}}
+{"axe":5,"syn":true,"q":"combien au départ","r":null}
+{"axe":5,"syn":true,"q":"menu","r":null}
+{"axe":5,"apres":null,"restaurationSansJournal":"b"}
+{"axe":10,"unitesFictives":true,"fails":2,"critique":false,"r":{"succes":38,"cout":3.1578947368421053,"admis":true}}
+{"axe":10,"unitesFictives":true,"fails":3,"critique":false,"r":{"succes":37,"cout":3.2432432432432434,"admis":false}}
+{"axe":10,"unitesFictives":true,"fails":0,"critique":true,"r":{"succes":39,"cout":3.076923076923077,"admis":false}}
+{"axe":10,"annonce":"envoyé","preuve":[],"accepte":false}
+{"axe":10,"annonce":"envoyé","preuve":["R"],"accepte":true}
+{"axe":10,"annonce":"envoyé","preuve":["R","R"],"accepte":false}
+{"voie":"local","n":50,"mediane":0.006254000000012638,"p95":0.03376899999989291}
+{"voie":"http","n":50,"mediane":3.8570359999999937,"p95":9.83297400000015}
+{"voie":"mcp","n":50,"mediane":0.13245549999987816,"p95":1.6270949999998265}
+{"voie":"boucle","n":18,"mediane":0.00488699999993969,"p95":0.10869099999990794}
+{"voie":"workflow","n":18,"mediane":0.014100999999982378,"p95":2.1824669999998605}
+{"voie":"sdk","n":18,"mediane":7.7592844999999215,"p95":104.10392899999988}
