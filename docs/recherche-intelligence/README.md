@@ -1,5 +1,7 @@
 # Intelligence commerciale · Najama · #18
 
+**Reprise NJ18B · Recherche ouverte.** [Nouvelles expériences et limites](experience/README.md) sur les refus indirects, les offres modifiées et les reprises concurrentes. Le bilan NJ18A ci-dessous décrit la première campagne. Les 22/25 ne sont pas une validation de compréhension. Les commandes de la seconde campagne sont dans son sous-dossier.
+
 2 janvier 2027 • Recherche publique séparée de L0. Node 24.24.0, npm ci --ignore-scripts puis npm test dans ce dossier. Aucun modèle ni compte. Voir [les entrées](donnees.ts), [le banc](essai.ts) et [34 observations](parcours.jsonl).
 
 ## Diagnostic de reprise
