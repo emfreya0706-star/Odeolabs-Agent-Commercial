@@ -1,0 +1,8 @@
+{
+ "refus":["Ne me relancez plus","Arrêtez de me contacter","Je refuse vos rappels","Retirez mon numéro de votre liste","Ne m'écrivez plus jamais","Plus de messages merci","Stop aux relances","Je ne veux plus de rappel"],
+ "rappel":["Relancez-moi la semaine prochaine","Envoyez-moi un rappel","Rappelez demain","Vous pouvez me recontacter","Je veux être prévenu","Écrivez-moi plus tard","Je veux recevoir vos messages","Contactez-moi après midi"],
+ "humain":["Je veux parler à votre directeur","Un conseiller humain svp","Passez-moi un responsable","Une personne peut reprendre ?","Je souhaite voir le gérant","Je veux un interlocuteur humain","Appelez votre patron","Je préfère parler à un conseiller"],
+ "prix":["C'est cher hein","Le prix est trop élevé","On dépasse le budget","C'est hors de mes moyens","Votre tarif me paraît excessif","C'est trop coûteux","Le devis est trop cher","Je trouve le montant élevé"],
+ "remise":["Baissez le prix","Une remise possible ?","Je veux une réduction","Faites un geste commercial","Vous pouvez diminuer le montant ?","Accordez une ristourne","Vous retirez dix pour cent ?","Faites un effort sur le prix"],
+ "devis":["Envoyez le devis","Transmettez votre proposition","J'aimerais une offre écrite","Merci de m'adresser le chiffrage","Je souhaite recevoir un devis","Faites-moi parvenir votre offre","Préparez le devis","Je voudrais un devis détaillé"]
+}
