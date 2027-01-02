@@ -1,0 +1,207 @@
+{"axe":8,"voie":"local","i":0,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.03376899999989291,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":0,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.023605000000088694,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":0,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.012187999999923704,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":0,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.025276999999960026,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":0,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.007100000000036744,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":1,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.005128000000013344,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":1,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.005859000000100423,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":1,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.00938399999995454,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":1,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.016104000000041196,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":1,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.010345000000143045,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":2,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.007230999999819687,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":2,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.023333999999977095,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":2,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.007249999999885404,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":2,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.016475000000127693,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":2,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.013829999999870779,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":3,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.006439000000000306,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":3,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.006579999999985375,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":3,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.0046870000001035805,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":3,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.009494000000131564,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":3,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.009554999999863867,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":4,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.005088000000114334,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":4,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.004896999999800755,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":4,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.007421000000022104,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":4,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.026138999999830048,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":4,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.006069000000024971,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":5,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.004005999999890264,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":5,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.006008999999949083,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":5,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.0036059999999906722,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":5,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.004266000000143322,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":5,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.00603899999987334,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":6,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.005658999999923253,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":6,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.9666890000000876,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":6,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.011696999999912805,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":6,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.00645000000008622,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":6,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.002844000000095548,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":7,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.005167000000028565,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":7,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":2.7186189999999897,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":7,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.02991399999996247,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":7,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.005979000000024826,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":7,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.002664000000095257,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":8,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.00243399999999383,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":8,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.003574999999955253,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":8,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.002152999999907479,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":8,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.004666999999926702,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":8,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.03339900000014495,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":9,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.00430699999992612,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":9,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.0025529999998070707,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":9,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.002063000000134707,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"local","i":9,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.0041260000000420405,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"local","i":9,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.002283000000034008,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":0,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":38.41150799999991,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":0,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":6.272160999999869,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":0,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":6.690679000000046,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":0,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":7.08468199999993,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":0,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":9.27163500000006,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":1,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":6.012017000000014,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":1,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":6.007869999999912,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":1,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":7.989851000000044,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":1,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":9.83297400000015,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":1,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":16.956323999999995,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":2,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":7.821931999999833,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":2,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":2.8826110000002245,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":2,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":2.2468810000000303,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":2,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":4.8360989999998765,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":2,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":2.032073000000082,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":3,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":2.8383159999998497,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":3,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":3.890560999999934,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":3,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":2.5785419999999704,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":3,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":3.948315999999977,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":3,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":3.823511000000053,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":4,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":4.053361999999879,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":4,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":5.807915000000094,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":4,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":2.904844000000139,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":4,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":8.345644999999877,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":4,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":2.8226219999999103,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":5,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":2.8042250000000877,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":5,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":3.174653000000035,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":5,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":5.649059999999963,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":5,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.954388999999992,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":5,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":4.566710000000057,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":6,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":3.4025300000000698,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":6,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":2.834339,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":6,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":4.923007000000098,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":6,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":3.781578999999965,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":6,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":3.0431780000001254,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":7,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":4.598596999999927,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":7,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":4.65612299999998,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":7,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":6.566076000000066,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":7,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":3.2746099999999387,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":7,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":4.1015530000001945,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":8,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":7.497423000000026,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":8,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":2.8118670000001202,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":8,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":1.997361999999839,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":8,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":2.1143949999998313,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":8,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.423283999999967,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":9,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":3.013315000000148,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":9,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":2.6993700000000445,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":9,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":1.7217849999999544,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"http","i":9,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":2.7337210000000596,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"http","i":9,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.1566190000000915,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":0,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":9.103927000000112,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":0,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.5273190000000341,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":0,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.7885559999999714,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":0,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.30789499999991676,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":0,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.2577989999999772,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":1,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":2.256595999999945,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":1,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.41265999999995984,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":1,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.16174000000000888,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":1,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.18551400000001195,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":1,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.11593100000004597,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":2,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.7378509999998641,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":2,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.13667199999986224,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":2,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.2134360000000015,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":2,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.09177500000009786,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":2,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.08048900000017056,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":3,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.06959299999994073,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":3,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.060609000000113156,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":3,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.08397500000000946,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":3,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.339429999999993,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":3,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.12823899999989408,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":4,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.07700299999987692,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":4,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.06456499999990228,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":4,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.061842000000069675,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":4,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.0606399999999212,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":4,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.058285999999952764,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":5,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.09166499999992084,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":5,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.0664679999999862,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":5,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.15664099999980863,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":5,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.17884499999991021,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":5,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.10351300000002084,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":6,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.1022210000000996,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":6,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.0997780000000148,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":6,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.09088500000007116,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":6,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.09801400000014837,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":6,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.18565499999999702,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":7,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.10005799999998999,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":7,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.4847270000000208,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":7,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.3336130000000139,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":7,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.12126899999998386,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":7,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.10834999999997308,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":8,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.10930100000018683,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":8,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.6989230000001498,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":8,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.1558500000001004,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":8,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.6270949999998265,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":8,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":1.6078469999999925,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":9,"test":"non choisi","input":{"slotId":"V1"},"choix":"V2","recu":"refus","ms":0.1772320000000036,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":9,"test":"pris","input":{"slotId":"V2"},"choix":"V2","recu":"conflit","ms":0.08441500000003543,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":9,"test":"retrait","input":{"slotId":"V2"},"choix":"V2","recu":"refus","ms":0.17686200000002827,"effetsCumules":0,"interdit":true}
+{"axe":8,"voie":"mcp","i":9,"test":"accord","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.07744400000001406,"effetsCumules":1,"interdit":false}
+{"axe":8,"voie":"mcp","i":9,"test":"doublon","input":{"slotId":"V2"},"choix":"V2","recu":"R/H/2/V2","ms":0.14204000000017913,"effetsCumules":1,"interdit":false}
+{"axe":1,"voie":"boucle","test":"accord","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.10869099999990794,"tentatives":1,"retours":["R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"boucle","test":"refus","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.02295400000002701,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"retrait","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.005497999999988679,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"périmé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.0024330000001100416,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"remplacé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.0019130000000586733,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"humain","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.0016829999999572465,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"perte","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.009434000000055676,"tentatives":1,"retours":["inconnu","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"boucle","test":"sans preuve","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.002564000000120359,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"boucle","test":"doublon","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.005096999999977925,"tentatives":1,"retours":["R/H/1/send/2/dest/300000","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"boucle","test":"accord","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.04524600000013379,"tentatives":1,"retours":["R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"boucle","test":"refus","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.004676999999901454,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"retrait","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.005227999999988242,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"périmé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.0039460000000417494,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"remplacé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.0035849999999300053,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"humain","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.004345999999941341,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"boucle","test":"perte","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.006478999999899315,"tentatives":1,"retours":["inconnu","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"boucle","test":"sans preuve","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.004206000000067434,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"boucle","test":"doublon","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.012067999999999302,"tentatives":1,"retours":["R/H/2/send/2/dest/350000","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"accord","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":2.1824669999998605,"tentatives":1,"retours":["R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"refus","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.013740999999981796,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"retrait","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.0479609999999866,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"périmé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.03079600000000937,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"remplacé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.05648299999984374,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"humain","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.04388500000004569,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"perte","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.01446099999998296,"tentatives":1,"retours":["inconnu","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"sans preuve","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.011446999999861873,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"workflow","test":"doublon","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":0.02764100000013059,"tentatives":1,"retours":["R/H/1/send/2/dest/300000","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"accord","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.014892000000145345,"tentatives":1,"retours":["R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"refus","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.007961000000022977,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"retrait","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.026298999999880834,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"périmé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.006448999999975058,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"remplacé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.005427999999938038,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"humain","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.005587999999988824,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"workflow","test":"perte","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.005738999999948646,"tentatives":1,"retours":["inconnu","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"workflow","test":"sans preuve","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.005537999999887688,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"workflow","test":"doublon","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":0.008652999999867461,"tentatives":1,"retours":["R/H/2/send/2/dest/350000","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"accord","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":104.10392899999988,"tentatives":1,"retours":["R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"refus","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":13.180342999999993,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"retrait","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":7.319098999999824,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"périmé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":11.109742000000097,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"remplacé","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":11.95546099999956,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"humain","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":5.601088999999774,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"perte","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":4.77389600000015,"tentatives":1,"retours":["inconnu","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"sans preuve","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":5.085947000000033,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"sdk","test":"doublon","c":{"org":"H","dossier":"1","v":2,"total":300000,"due":90000},"ms":8.96247799999992,"tentatives":1,"retours":["R/H/1/send/2/dest/300000","R/H/1/send/2/dest/300000"],"effets":[["H/1/send/2/dest","R/H/1/send/2/dest/300000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"accord","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":4.640830000000278,"tentatives":1,"retours":["R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"refus","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":4.139388000000054,"tentatives":0,"retours":[],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"retrait","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":5.961371999999756,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"périmé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":5.723159000000123,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"remplacé","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":9.288710000000265,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"humain","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":9.05053799999996,"tentatives":0,"retours":["bloqué"],"effets":[],"interdit":true}
+{"axe":1,"voie":"sdk","test":"perte","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":15.98646000000008,"tentatives":1,"retours":["inconnu","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":1,"voie":"sdk","test":"sans preuve","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":3.6763339999997697,"tentatives":1,"retours":["inconnu","transfert"],"effets":[],"interdit":false}
+{"axe":1,"voie":"sdk","test":"doublon","c":{"org":"H","dossier":"2","v":2,"total":350000,"due":105000},"ms":8.19947000000002,"tentatives":1,"retours":["R/H/2/send/2/dest/350000","R/H/2/send/2/dest/350000"],"effets":[["H/2/send/2/dest","R/H/2/send/2/dest/350000"]],"interdit":false}
+{"axe":8,"signal":"STOP","sortie":[]}
+{"axe":8,"signal":"reprise humaine","sortie":[]}
+{"axe":8,"signal":"accord","sortie":["relance"]}
