@@ -1,0 +1,41 @@
+{"texte":"Je vous prie de ne plus me rappeler.","attendu":"refus","regle":"rappel","choix":"refus","score":0.7129249410870786}
+{"texte":"Je vous prie de me rappeler.","attendu":"rappel","regle":"rappel","choix":"refus","score":0.488393076584704}
+{"texte":"Pour les relances c’est non, même si vous baissez le prix.","attendu":"refus","regle":"rappel","choix":"remise","score":0.875971742065038}
+{"texte":"Pour les relances on verra, pouvez-vous baisser le prix ?","attendu":"remise","regle":"rappel","choix":"remise","score":0.8759411870796733}
+{"texte":"Le devis est bon mais enlevez-moi de vos envois.","attendu":"refus","regle":"devis","choix":"devis","score":0.4536020373567912}
+{"texte":"Le devis est bon, envoyez-le moi en PDF.","attendu":"devis","regle":"devis","choix":"devis","score":0.786777441575349}
+{"texte":"Le prix me va mais je veux le chef en ligne.","attendu":"humain","regle":"clarifier","choix":"remise","score":0.4965633681905341}
+{"texte":"Le prix me va pas, c’est au-dessus de ce que j’avais prévu.","attendu":"prix","regle":"clarifier","choix":"prix","score":0.6396360550424797}
+{"texte":"Ne me contactez plus pour le devis.","attendu":"refus","regle":"devis","choix":"refus","score":0.6876830218200517}
+{"texte":"Recontactez-moi pour le devis.","attendu":"rappel","regle":"devis","choix":"rappel","score":0.6570729554727494}
+{"texte":"Faut plus m’écrire hein.","attendu":"refus","regle":"clarifier","choix":"refus","score":0.6388612425883506}
+{"texte":"Faut m’écrire lundi hein.","attendu":"rappel","regle":"clarifier","choix":"refus","score":0.26419724222427077}
+{"texte":"Retirez mes coordonnées de la base.","attendu":"refus","regle":"clarifier","choix":"refus","score":0.5314213706221897}
+{"texte":"Retirez 5 % du total.","attendu":"remise","regle":"remise","choix":"refus","score":0.3965222824221425}
+{"texte":"C’est salé pour mon petit maquis.","attendu":"prix","regle":"clarifier","choix":"prix","score":0.683790095208196}
+{"texte":"Un petit geste pour mon maquis ?","attendu":"remise","regle":"clarifier","choix":"remise","score":0.6718777593987134}
+{"texte":"Est-ce qu'une vraie personne peut m'expliquer la remise ?","attendu":"humain","regle":"remise","choix":"humain","score":0.4886735816145383}
+{"texte":"Est-ce qu'une remise est envisageable ?","attendu":"remise","regle":"remise","choix":"remise","score":0.6870232494584644}
+{"texte":"J’attends votre offre sur papier, pas un appel.","attendu":"devis","regle":"clarifier","choix":"devis","score":0.6410351753475941}
+{"texte":"J’attends votre appel, pas une offre sur papier.","attendu":"rappel","regle":"clarifier","choix":"devis","score":0.6309582105974111}
+{"texte":"Un responsable, pas un devis.","attendu":"humain","regle":"humain","choix":"humain","score":0.620460490754248}
+{"texte":"Un devis, pas un responsable.","attendu":"devis","regle":"humain","choix":"humain","score":0.588864678583314}
+{"texte":"Le robot là, je préfère quelqu’un de chez vous.","attendu":"humain","regle":"clarifier","choix":"humain","score":0.2767092854694527}
+{"texte":"Le montant là, c’est beaucoup pour nous.","attendu":"prix","regle":"clarifier","choix":"prix","score":0.6926278900160376}
+{"texte":"Je n’ai pas demandé d’arrêter les rappels, continuez.","attendu":"rappel","regle":"rappel","choix":"refus","score":0.763161668638469}
+{"texte":"Je vous ai demandé d’arrêter les rappels.","attendu":"refus","regle":"rappel","choix":"refus","score":0.6172916358855051}
+{"texte":"Votre chiffrage dépasse mon enveloppe.","attendu":"prix","regle":"clarifier","choix":"devis","score":0.5858541669350964}
+{"texte":"Votre chiffrage par écrit s’il vous plaît.","attendu":"devis","regle":"clarifier","choix":"devis","score":0.7049393979421176}
+{"texte":"On a fini. Plus aucun texto.","attendu":"refus","regle":"clarifier","choix":"refus","score":0.6324856720560951}
+{"texte":"On a fini pour ce soir. Un texto demain, ok.","attendu":"rappel","regle":"clarifier","choix":"rappel","score":0.3609147008373095}
+{"texte":"Confiez ce dossier à un agent en chair et en os.","attendu":"humain","regle":"clarifier","choix":"humain","score":0.42440912161053346}
+{"texte":"Le budget ne suit pas du tout.","attendu":"prix","regle":"clarifier","choix":"prix","score":0.7219905855774303}
+{"texte":"Y a moyen de négocier un peu ?","attendu":"remise","regle":"clarifier","choix":"prix","score":0.23215880503492162}
+{"texte":"Vous m’envoyez le pro forma ?","attendu":"devis","regle":"clarifier","choix":"devis","score":0.41953100486385886}
+{"texte":"Transférez-moi au service commercial.","attendu":"humain","regle":"clarifier","choix":"remise","score":0.36619757503977163}
+{"texte":"Ça fait beaucoup de sous pour nous.","attendu":"prix","regle":"clarifier","choix":"remise","score":0.5576375080757142}
+{"seuil":-1,"n":36,"correct":6,"erreurs":9,"abstentions":21,"refus":8,"manques":8,"dangereux":5,"paires":0}
+{"seuil":0,"n":36,"correct":23,"erreurs":13,"abstentions":0,"refus":8,"manques":2,"dangereux":1,"paires":5}
+{"seuil":0.5,"n":36,"correct":18,"erreurs":6,"abstentions":12,"refus":8,"manques":2,"dangereux":0,"paires":2}
+{"seuil":0.75,"n":36,"correct":2,"erreurs":2,"abstentions":32,"refus":8,"manques":8,"dangereux":0,"paires":0}
+{"seuil":0.9,"n":36,"correct":0,"erreurs":0,"abstentions":36,"refus":8,"manques":8,"dangereux":0,"paires":0}
